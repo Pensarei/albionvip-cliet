@@ -4,13 +4,21 @@ O [Albion VIP](https://albionvip.com/) coleta dados de mercado do Albion Online 
 
 O Windows é a plataforma principal. O Android está em beta, e as versões para macOS e Linux continuam em aprimoramento.
 
+## Atualizações na v2.0.4
+
+O Albion VIP verifica a versão ao iniciar e a cada 6 horas enquanto está em execução. Se a conexão falhar, o app tenta novamente. A captura só é bloqueada quando o aplicativo confirma uma versão mais nova.
+
+Se fechar o aviso, use **Atualizar para v…** na barra superior do Desktop ou **Baixar atualização** na tela inicial do Android para reabrir os downloads.
+
+[Ver as correções da v2.0.4](https://github.com/Pensarei/albionvip-cliet/releases/tag/v2.0.4)
+
 ## Download e instalação
 
 [Baixe a versão mais recente](https://github.com/Pensarei/albionvip-cliet/releases/latest) e escolha o arquivo do seu sistema. Se houver uma opção com o sufixo `-Beta`, use-a apenas se a versão principal apresentar problemas.
 
 ### 🪟 Windows
 
-1. Baixe `AlbionVIP-Windows-{versão}.exe` e execute o instalador.
+1. Baixe `AlbionVIP-Windows-2.0.4.exe` e execute o instalador. Se o cliente estiver na bandeja, autorize o encerramento para substituir o executável.
 2. Se faltar o driver de captura, o assistente do **Npcap** abrirá automaticamente. Mantenha as opções padrão e conclua a instalação.
 3. Na tela final, marque **Abrir Albion VIP** se quiser iniciar o aplicativo imediatamente.
 
